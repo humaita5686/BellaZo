@@ -310,9 +310,8 @@
 
     <!-- Card de Informações Gerais (Cinza-Esverdeado) -->
     <div class="card card-header">
-      <div contenteditable="true"><strong>Congregação:</strong> —</div>
+      <div contenteditable="true"><strong>Congregação:</strong>Nome e Horário</div>
       <div contenteditable="true"><strong>Endereço:</strong> —</div>
-      <div contenteditable="true"><strong>Horário:</strong> —</div>
     </div>
 
     <!-- Card RECEBEREMOS (Azul) -->
@@ -418,7 +417,7 @@
       let cardsExibidos = 0;
 
       for (let i = indiceInicial; i < todasAsLinhasValidas.length; i++) {
-        if (cardsExibidos >= 4) break;
+        if (cardsExibidos >= 5) break;
 
         const col = todasAsLinhasValidas[i];
         const dataSemana = col[MAPA_COLUNAS.semana] || "—";
